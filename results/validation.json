@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "independent reconstruction of published finite analytical model only",
+  "source_pdf_sha256": "9e3a2f3b7c7029a2d10031ec9dfceedd86e1ca8070b0946c97a66157c2f0354b",
+  "source_sections": [
+    "Section 7",
+    "Appendix A",
+    "Table 1",
+    "Figure 15"
+  ],
+  "configurations": 60,
+  "decoder_results": 180,
+  "exactly_normalized_distributions": 60,
+  "exact_baseline_agreements": 60,
+  "matched_map_optimality_checks": 60,
+  "q_half_baseline_agreements": 12,
+  "direct_fault_sequences": 32768,
+  "direct_joint_cells": 512,
+  "direct_enumeration_exact_agreement": true,
+  "table_1_printed_values_matched": 15,
+  "relative_reduction_percent": "17.35",
+  "absolute_reduction_percentage_points": "4.5635",
+  "mismatch_excess_percentage_points": "9.2186",
+  "random_sampling": false,
+  "physical_hardware": false,
+  "proprietary_runtime_executed": false
+}

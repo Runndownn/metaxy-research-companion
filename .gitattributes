@@ -1,0 +1,7 @@
+# Exact result and manifest bytes must remain stable on all platforms.
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+SHA256SUMS text eol=lf
+.gitattributes text eol=lf
